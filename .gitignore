@@ -1,0 +1,6 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# OS/editor artifacts
+.DS_Store
