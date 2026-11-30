@@ -4,7 +4,7 @@ Human activity recognition from a single 2.56-second smartphone motion
 window. 561 features in, one of six activities out, with a calibrated
 probability attached.
 
-Vikas Gulab Maurya · JLU08982 · Jagran Lakecity University, Bhopal
+Vikas Maurya · JLU08982 · Jagran Lakecity University, Bhopal
 ML (STAI2103) · Dr. Dileep Kumar Singh
 
 ---
