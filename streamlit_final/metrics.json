@@ -1,0 +1,172 @@
+{
+  "accuracy": 0.9603,
+  "macro_f1": 0.9602,
+  "n_test": 2947,
+  "n_errors": 117,
+  "error_rate": 0.0397,
+  "mean_conf_correct": 0.968,
+  "mean_conf_wrong": 0.7407,
+  "confusion_matrix": [
+    [
+      493,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      27,
+      444,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      13,
+      404,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      432,
+      56,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      11,
+      520,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "conf_hist": {
+    "bin_labels": [
+      "0.0-0.1",
+      "0.1-0.2",
+      "0.2-0.3",
+      "0.3-0.4",
+      "0.4-0.5",
+      "0.5-0.6",
+      "0.6-0.7",
+      "0.7-0.8",
+      "0.8-0.9",
+      "0.9-1.0"
+    ],
+    "correct": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      31,
+      45,
+      67,
+      121,
+      2564
+    ],
+    "wrong": [
+      0,
+      0,
+      0,
+      1,
+      6,
+      22,
+      24,
+      19,
+      16,
+      29
+    ]
+  },
+  "per_class": {
+    "WALKING": {
+      "precision": 0.9408,
+      "recall": 0.994,
+      "f1": 0.9667,
+      "support": 496
+    },
+    "WALKING_UPSTAIRS": {
+      "precision": 0.9652,
+      "recall": 0.9427,
+      "f1": 0.9538,
+      "support": 471
+    },
+    "WALKING_DOWNSTAIRS": {
+      "precision": 0.9926,
+      "recall": 0.9619,
+      "f1": 0.977,
+      "support": 420
+    },
+    "SITTING": {
+      "precision": 0.9752,
+      "recall": 0.8798,
+      "f1": 0.9251,
+      "support": 491
+    },
+    "STANDING": {
+      "precision": 0.9028,
+      "recall": 0.9774,
+      "f1": 0.9386,
+      "support": 532
+    },
+    "LAYING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 537
+    }
+  },
+  "comparison": [
+    {
+      "Model": "Majority class",
+      "Accuracy": 0.1822,
+      "Macro F1": 0.0514
+    },
+    {
+      "Model": "Hand rule, depth 3",
+      "Accuracy": 0.7224,
+      "Macro F1": 0.668
+    },
+    {
+      "Model": "Hand rule, 163 leaves",
+      "Accuracy": 0.8622,
+      "Macro F1": 0.8595
+    },
+    {
+      "Model": "Decision tree, depth 8",
+      "Accuracy": 0.8683,
+      "Macro F1": 0.865
+    },
+    {
+      "Model": "Random forest, 300 trees",
+      "Accuracy": 0.926,
+      "Macro F1": 0.9242
+    },
+    {
+      "Model": "Logistic regression (shipped)",
+      "Accuracy": 0.9603,
+      "Macro F1": 0.9602
+    },
+    {
+      "Model": "Linear SVM",
+      "Accuracy": 0.9667,
+      "Macro F1": 0.9671
+    }
+  ]
+}
